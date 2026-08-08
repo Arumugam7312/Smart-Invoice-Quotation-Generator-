@@ -1,0 +1,6 @@
+{
+  "name": "QuickQuote Pro",
+  "description": "Fast quotation, invoicing, and receipt management SaaS for Indian small businesses, freelancers, and service providers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
